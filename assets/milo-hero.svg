@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <title>Portrait des Katers Milo</title>
+  <rect width="800" height="800" rx="48" fill="#f4c95d"/>
+  <circle cx="660" cy="132" r="94" fill="#f8dc8a"/>
+  <circle cx="96" cy="678" r="150" fill="#efb94f"/>
+  <path d="M88 164h56M116 136v56M664 596h48M688 572v48" fill="none" stroke="#20332d" stroke-width="10" stroke-linecap="round" opacity="0.22"/>
+  <circle cx="674" cy="342" r="12" fill="#e87945"/>
+  <circle cx="116" cy="360" r="9" fill="#20332d" opacity="0.25"/>
+  <path d="M578 636c124 38 168-94 96-154-46-38-104 2-78 52 16 30 58 20 62-8" fill="none" stroke="#d87935" stroke-width="58" stroke-linecap="round"/>
+  <path d="M578 636c124 38 168-94 96-154-46-38-104 2-78 52 16 30 58 20 62-8" fill="none" stroke="#f2a65a" stroke-width="34" stroke-linecap="round"/>
+  <ellipse cx="400" cy="574" rx="196" ry="172" fill="#e88945"/>
+  <ellipse cx="400" cy="594" rx="112" ry="126" fill="#f7c48d"/>
+  <ellipse cx="306" cy="686" rx="78" ry="48" fill="#f7c48d"/>
+  <ellipse cx="494" cy="686" rx="78" ry="48" fill="#f7c48d"/>
+  <path d="M210 304 180 140l142 92c48-18 108-18 156 0l142-92-30 164v126c0 126-96 202-200 202S210 556 210 430Z" fill="#f2a65a"/>
+  <path d="m211 202 58 38-48 34Z M589 202l-58 38 48 34Z" fill="#d87935"/>
+  <path d="m346 234 20 72M400 222v82M454 234l-20 72" fill="none" stroke="#d87935" stroke-width="18" stroke-linecap="round"/>
+  <ellipse cx="318" cy="404" rx="29" ry="38" fill="#20332d"/>
+  <ellipse cx="482" cy="404" rx="29" ry="38" fill="#20332d"/>
+  <circle cx="328" cy="390" r="9" fill="white"/>
+  <circle cx="492" cy="390" r="9" fill="white"/>
+  <ellipse cx="270" cy="464" rx="42" ry="24" fill="#f7c48d" opacity="0.75"/>
+  <ellipse cx="530" cy="464" rx="42" ry="24" fill="#f7c48d" opacity="0.75"/>
+  <path d="M382 458h36l-18 20Z" fill="#b85c4a"/>
+  <path d="M400 478v18m0 0c-16 20-38 16-44 2m44-2c16 20 38 16 44 2" fill="none" stroke="#20332d" stroke-width="8" stroke-linecap="round"/>
+  <path d="m284 452-142-26M282 480l-150 10M516 452l142-26M518 480l150 10" fill="none" stroke="#20332d" stroke-width="8" stroke-linecap="round" opacity="0.65"/>
+  <path d="M302 564q98 62 196 0" fill="none" stroke="#20332d" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="400" cy="596" r="27" fill="#f4c95d" stroke="#20332d" stroke-width="8"/>
+  <path d="M306 686h-28m216 0h28" fill="none" stroke="#d87935" stroke-width="8" stroke-linecap="round"/>
+</svg>

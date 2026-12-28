@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Milo schläft auf einem weichen Bett</title>
+  <rect width="800" height="600" rx="36" fill="#dce8df"/>
+  <circle cx="654" cy="112" r="54" fill="#f4c95d"/>
+  <circle cx="676" cy="94" r="54" fill="#dce8df"/>
+  <path d="m124 110 8 20 20 8-20 8-8 20-8-20-20-8 20-8ZM544 62l6 15 15 6-15 6-6 15-6-15-15-6 15-6Z" fill="#e87945"/>
+  <ellipse cx="402" cy="474" rx="292" ry="88" fill="#b7cdbf"/>
+  <ellipse cx="402" cy="442" rx="292" ry="88" fill="#f8f5ee"/>
+  <path d="M544 394c92 86 12 188-126 152-116-30-100-156 4-164 70-6 104 52 66 88-26 24-70 6-58-22" fill="none" stroke="#d87935" stroke-width="72" stroke-linecap="round"/>
+  <path d="M544 394c92 86 12 188-126 152-116-30-100-156 4-164 70-6 104 52 66 88-26 24-70 6-58-22" fill="none" stroke="#f2a65a" stroke-width="46" stroke-linecap="round"/>
+  <ellipse cx="414" cy="366" rx="184" ry="126" fill="#f2a65a"/>
+  <path d="M198 280 184 176l94 58a142 142 0 0 1 102 0l94-58-14 104v70c0 86-64 140-142 140S198 436 198 350Z" fill="#f2a65a"/>
+  <path d="m204 218 44 28-36 26ZM364 218l-44 28 36 26Z" fill="#d87935"/>
+  <path d="M242 302q22 20 44 0M310 302q22 20 44 0" fill="none" stroke="#20332d" stroke-width="9" stroke-linecap="round"/>
+  <path d="m286 340 18 12 18-12" fill="#b85c4a"/>
+  <path d="M304 354v12m0 0q-18 16-32 2m32-2q18 16 32 2" fill="none" stroke="#20332d" stroke-width="6" stroke-linecap="round"/>
+  <path d="m250 236 12 42M286 224v48M322 236l-12 42" fill="none" stroke="#d87935" stroke-width="12" stroke-linecap="round"/>
+  <path d="m224 344-88-12M226 366l-92 12M364 344l88-12M362 366l92 12" fill="none" stroke="#20332d" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+  <path d="M410 286c102-30 202 22 214 126-74 56-190 56-268 4 44-40 52-92 54-130Z" fill="#e88945" opacity="0.9"/>
+  <path d="M450 326q70-12 118 30M428 364q82-8 138 30" fill="none" stroke="#d87935" stroke-width="14" stroke-linecap="round" opacity="0.7"/>
+  <g fill="#20332d" font-family="Arial, sans-serif" font-weight="700">
+    <text x="566" y="236" font-size="54">z</text>
+    <text x="622" y="184" font-size="42">z</text>
+    <text x="664" y="142" font-size="30">z</text>
+  </g>
+</svg>
