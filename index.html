@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lerne Milo kennen: eine verspielte Website über die Liebe zu Katzen, Katzenfakten und das Katzenleben.">
+    <meta name="theme-color" content="#20332d">
+    <title>Miau. – Mehr Katze. Mehr Glück.</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="#top" aria-label="Miau Startseite">miau<span>.</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menü öffnen">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
+          <a href="#steckbrief">Steckbrief</a>
+          <a href="#galerie">Galerie</a>
+          <a class="nav-cta" href="#fakten">Katzenwissen <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span aria-hidden="true"></span> Willkommen im Katzenparadies</p>
+            <h1>Mehr <span>Katze.</span><br>Mehr Glück.</h1>
+            <p class="hero-text">Lerne Milo kennen: einen neugierigen Kater mit einer Vorliebe für Sonntagsnöppchen, Fensterbänke und Mitternachtsolympiade.</p>
+            <div class="hero-actions">
+              <a class="button button--primary" href="#steckbrief">Milo entdecken <span aria-hidden="true">→</span></a>
+              <a class="text-link" href="#fakten">Katzenfakten entdecken <span aria-hidden="true">↓</span></a>
+            </div>
+            <p class="hero-note"><span aria-hidden="true">✦</span> 100 % Kuschelenergie. 0 % Langeweile.</p>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-dots" aria-hidden="true"></div>
+            <img class="hero-image" src="assets/milo-hero.svg" alt="Illustriertes Porträt des orange gefärbten Katers Milo" width="800" height="800">
+            <div class="floating-card floating-card--top">
+              <span class="floating-icon" aria-hidden="true">♥</span>
+              <span><strong>Knuddellevel</strong><small>immer auf 100 %</small></span>
+            </div>
+            <div class="floating-card floating-card--bottom">
+              <span class="floating-icon floating-icon--dark" aria-hidden="true">z</span>
+              <span><strong>Schlafpensum</strong><small>16 Stunden pro Tag</small></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats" aria-label="Milos Katzenwerte">
+        <div class="container stats-grid">
+          <div class="stat"><strong>16<span>h</span></strong><span>von purem Schlafglück</span></div>
+          <div class="stat"><strong>32<span>km/h</span></strong><span>beim plötzlichen Sprint</span></div>
+          <div class="stat"><strong>∞</strong><span>Portionen Neugier</span></div>
+        </div>
+      </section>
+
+      <section class="section profile" id="steckbrief">
+        <div class="container profile-grid">
+          <div class="profile-image">
+            <img src="assets/milo-play.svg" alt="Illustration von Milo, der mit einem gelben Ball spielt" width="800" height="600" loading="lazy">
+            <span class="image-sticker" aria-hidden="true">mein Held</span>
+          </div>
+          <div class="profile-copy">
+            <p class="section-kicker">Der Star des Hauses</p>
+            <h2>Hi, ich bin Milo.</h2>
+            <p class="section-lead">Kater, Träumer und gelegentlicher Dieb von Socken. Milo beweist jeden Tag, dass ein Zuhause erst mit einer Katze wirklich komplett ist.</p>
+            <dl class="fact-list">
+              <div><dt>Alter</dt><dd>3 Jahre</dd></div>
+              <div><dt>Art</dt><dd>Hauskatze mit Starkarriere</dd></div>
+              <div><dt>Lieblingsplatz</dt><dd>Die warme Fensterbank</dd></div>
+              <div><dt>Superkraft</dt><dd>Sprinten um 3 Uhr nachts</dd></div>
+            </dl>
+            <ul class="tags" aria-label="Milos Lieblingsdinge">
+              <li>Thunfisch</li>
+              <li>Papiertüten</li>
+              <li>Sonnenplätze</li>
+              <li>Herzensmenschen</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery" id="galerie">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Ein Tag mit Milo</p>
+              <h2>Drei Modi. Ein Kater.</h2>
+            </div>
+            <p>Von der Abenddämmerung bis zum nächsten Nickerchen: Milo hat für jeden Moment den passenden Modus.</p>
+          </div>
+          <div class="gallery-grid">
+            <article class="gallery-card">
+              <div class="gallery-image"><img src="assets/milo-sleep.svg" alt="Illustration von Milo, der auf einem weichen Bett schläft" width="800" height="600" loading="lazy"></div>
+              <div class="gallery-caption"><span>01</span><div><h3>Schlafmodus</h3><p>Die wichtigste Aufgabe des Tages: erneut aufladen.</p></div></div>
+            </article>
+            <article class="gallery-card">
+              <div class="gallery-image"><img src="assets/milo-play.svg" alt="Illustration von Milo beim Spielen mit einem Ball" width="800" height="600" loading="lazy"></div>
+              <div class="gallery-caption"><span>02</span><div><h3>Beutemodus</h3><p>Ein Ball, null Chance: Für Milo ist er unbezwingbar.</p></div></div>
+            </article>
+            <article class="gallery-card">
+              <div class="gallery-image"><img src="assets/milo-cuddle.svg" alt="Illustration von Milo, der ein Herzkissen umarmt" width="800" height="600" loading="lazy"></div>
+              <div class="gallery-caption"><span>03</span><div><h3>Knuddelmodus</h3><p>Sobald das Herz auf dem Programm steht, ist Milo dabei.</p></div></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="facts" id="fakten">
+        <div class="container facts-grid">
+          <div class="facts-copy">
+            <p class="section-kicker section-kicker--light">Kleines Katzenwissen</p>
+            <h2>Wusstest du das?</h2>
+            <p>Katzen sind voller Überraschungen. Lade einen neuen Fakt und tauche ein in ihre wunderbar eigenwillige Welt.</p>
+          </div>
+          <div class="fact-card">
+            <span class="fact-label">Fakt <span id="fact-count">1</span> von 6</span>
+            <p class="fact-text" id="fact-text" aria-live="polite">Katzen haben über 20 verschiedene Gesichtsmuskeln – genug, um selbst einen anspruchsvollen Blick zu zaubern.</p>
+            <button class="button button--light" id="fact-button" type="button">Anderen Fakt laden <span aria-hidden="true">↻</span></button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="logo" href="#top" aria-label="Zurück zum Seitenanfang">miau<span>.</span></a>
+        <p>Mit viel Liebe und ein paar Pfoten gemacht. <span id="year"></span></p>
+        <a class="back-to-top" href="#top">Nach oben <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+  </body>
+</html>

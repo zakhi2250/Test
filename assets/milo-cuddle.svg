@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Milo umarmt ein Herzkissen</title>
+  <rect width="800" height="600" rx="36" fill="#d9e4f2"/>
+  <circle cx="132" cy="132" r="70" fill="#c4d6ec"/>
+  <circle cx="680" cy="132" r="48" fill="#f4c95d"/>
+  <path d="m126 304 8 20 20 8-20 8-8 20-8-20-20-8 20-8ZM664 286l8 20 20 8-20 8-8 20-8-20-20-8 20-8Z" fill="#e87945"/>
+  <ellipse cx="400" cy="526" rx="270" ry="42" fill="#bccde1"/>
+  <ellipse cx="400" cy="400" rx="154" ry="128" fill="#f2a65a"/>
+  <ellipse cx="400" cy="414" rx="88" ry="92" fill="#f7c48d"/>
+  <path d="M300 160 280 60l100 60Z M500 160 520 60l-100 60Z" fill="#f2a65a"/>
+  <path d="m296 130 8-38 40 26ZM504 130l-8-38-40 26Z" fill="#d87935"/>
+  <circle cx="400" cy="220" r="122" fill="#f2a65a"/>
+  <path d="m356 126 12 48M400 116v56M444 126l-12 48" fill="none" stroke="#d87935" stroke-width="14" stroke-linecap="round"/>
+  <path d="M326 218q25 24 50 0M424 218q25 24 50 0" fill="none" stroke="#20332d" stroke-width="9" stroke-linecap="round"/>
+  <path d="m382 254 18 14 18-14" fill="#b85c4a"/>
+  <path d="M400 268v14m0 0q-18 16-34 2m34-2q18 16 34 2" fill="none" stroke="#20332d" stroke-width="7" stroke-linecap="round"/>
+  <path d="m302 254-108-18M304 278l-112 12M498 254l108-18M496 278l112 12" fill="none" stroke="#20332d" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <path d="M400 526C344 470 272 430 272 366c0-58 74-74 110-26l18 24 18-24c36-48 110-32 110 26 0 64-72 104-128 160Z" fill="#e87945" stroke="#fffdf8" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M400 480c-40-40-90-70-90-108 0-36 46-46 68-16l22 30 22-30c22-30 68-20 68 16 0 38-50 68-90 108Z" fill="#f7d9c4"/>
+  <path d="M268 384c-46 42-26 102 40 104l64-24M532 384c46 42 26 102-40 104l-64-24" fill="none" stroke="#f2a65a" stroke-width="46" stroke-linecap="round"/>
+  <ellipse cx="376" cy="464" rx="34" ry="24" fill="#f7c48d" transform="rotate(-18 376 464)"/>
+  <ellipse cx="424" cy="464" rx="34" ry="24" fill="#f7c48d" transform="rotate(18 424 464)"/>
+</svg>
